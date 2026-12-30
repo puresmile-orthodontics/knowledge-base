@@ -5,9 +5,13 @@
 
 ## Braces
 
+* [Braces Adjustment Appointment](braces-adjustment-appointment.md)
 * [Dietary Adjustments for Braces](dietary-adjustments-for-braces.md)
 
 ## More Topics
 
+* [Digital Dental Impression](digital-dental-impression.md)
+* [Adhesive Removal](adhesive-removal.md)
 * [Nickel-Titanium Archwire](nickel-titanium-archwire.md)
 * [Stainless Steel Archwire](stainless-steel-archwire.md)
+* [Smile Aesthetics](smile-aesthetics.md)
