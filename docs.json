@@ -13,21 +13,38 @@
       {
         "group": "Braces",
         "pages": [
+          "treatment-duration-for-braces",
           "braces-adjustment-appointment",
           "self-ligating-braces",
+          "gold-plated-braces",
           "pain-management-in-braces",
           "dietary-adjustments-for-braces"
         ]
       },
       {
+        "group": "Retainers & After Treatment",
+        "pages": [
+          "retainers-after-braces"
+        ]
+      },
+      {
+        "group": "Treatment Questions",
+        "pages": [
+          "initial-orthodontic-consultation"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
+          "orthodontic-records-appointment",
+          "banding-appointment",
           "digital-dental-impression",
           "adhesive-removal",
           "nickel-titanium-archwire",
           "stainless-steel-archwire",
           "water-flosser",
           "smile-aesthetics",
+          "american-board-of-orthodontics-certification",
           "puresmile-orthodontics-reviews"
         ]
       },
