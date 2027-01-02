@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Chicago Orthodontics Knowledge Base"
+type: dataset
+authors:
+  - name: "Puresmile Orthodontics"
+url: "https://github.com/puresmile-orthodontics/knowledge-base"
+repository-code: "https://github.com/puresmile-orthodontics/knowledge-base"
+date-released: 2026-12-24
+version: "1.0.0"
+keywords:
+  - "traditional braces"
+  - "clear braces"
+  - "invisalign / clear aligners"
+  - "custom retainers"
+  - "phase 1 early treatment"
+  - "invisalign"
+  - "early childhood treatment"
+  - "clear aligners"
